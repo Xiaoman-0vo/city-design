@@ -1,0 +1,24 @@
+{
+  "project_id": null,
+  "revision_id": null,
+  "parent_revision_id": null,
+  "source_skp_sha256": null,
+  "skp_path": null,
+  "skp_sha256": null,
+  "sketchup_build": null,
+  "os": null,
+  "sdk_build": null,
+  "scene_snapshot_ref": null,
+  "active_branch_map_ref": null,
+  "protected_scope_ref": null,
+  "object_index_ref": null,
+  "interface_registry_ref": null,
+  "change_plan_ref": null,
+  "qa_report_ref": null,
+  "gates": {
+    "script_readback": "pending",
+    "desktop_review": "pending",
+    "design_confirmation": "pending"
+  },
+  "release_status": "candidate"
+}

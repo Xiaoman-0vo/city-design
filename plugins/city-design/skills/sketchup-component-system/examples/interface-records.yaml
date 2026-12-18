@@ -1,0 +1,86 @@
+# EXAMPLE ONLY — aliases and topology are illustrative, not observed sample model data.
+# Actual UUIDs/native paths, boundaries, z and dimensions must be verified on site.
+interfaces:
+  - interface_id: IF-GROUND-017A
+    kind: GROUND_EDGE
+    owner: SITE-GROUND-NORTH
+    hosts: [SITE-ROAD-017, SITE-CURB-017]
+    basis: [verified_road_edge, confirmed_surface_profile]
+    participants: [SITE-ROAD-017, SITE-CURB-017]
+    frame: project_world
+    unit: mm
+    canonical_edge_ref: null
+    z_profile: null
+    authorized_write_candidates: [SITE-CURB-017, SITE-ROAD-017]
+    checks: [planar_partition, sectional_contact, elevation_profile]
+    exceptions: [approved_subbase_contact]
+    status: pending_site_check
+  - interface_id: IF-GROUND-017B
+    kind: GROUND_EDGE
+    hosts: [SITE-CURB-017, SITE-SIDEWALK-017]
+    basis: [confirmed_top_edge_and_section]
+    checks: [shared_boundary, step_profile, no_unapproved_overlap]
+    status: pending_site_check
+  - interface_id: IF-GROUND-017C
+    kind: GROUND_EDGE
+    hosts: [SITE-SIDEWALK-017, SITE-GREEN-017]
+    basis: [verified_surface_partition]
+    checks: [same_layer_overlap, z_profile, drainage_direction]
+    exceptions: [approved_planting_layer, underground_volume]
+    status: pending_site_check
+  - interface_id: IF-STAIR-003-SLAB_OPENING
+    kind: SLAB_OPENING
+    owner: DEMO-SLAB-003
+    hosts: [DEMO-SLAB-003]
+    participants: [DEMO-STAIR-003, DEMO-LANDING-003, DEMO-OPENING-003]
+    basis: [actual_upper_zone, approved_landing, actual_slab_thickness]
+    frame: project_world
+    unit: mm
+    opening_geometry_ref: null
+    authorized_write_candidates: [DEMO-SLAB-003, DEMO-OPENING-003, DEMO-LANDING-003]
+    approval_required: structural_and_design
+    checks: [actual_through_void, endpoint_contact, clearance_envelope]
+    exceptions: [approved_support_contact_outside_clearance]
+    thresholds: null
+    status: pending_site_check
+  - interface_id: IF-DEMO-COURT-DOOR
+    kind: DOOR_PASSAGE
+    actual_host: null
+    basis: user_design_intent
+    exact_position: null
+    related_interface: IF-DEMO-COURT-PASSAGE
+    checks: [through_opening, threshold, swing, independent_passage_continuity]
+    status: pending_site_check
+  - interface_id: IF-DEMO-COURT-PASSAGE
+    kind: PATH_CLEARANCE
+    actual_endpoints: null
+    checks: [before_after_continuity, no_unapproved_obstruction]
+    status: pending_site_check
+  - interface_id: IF-STAIR-003-LOWER
+    kind: STAIR_ENDPOINT
+    owner: DEMO-STAIR-003
+    participants: [DEMO-STAIR-003]
+    endpoint: lower
+    receiving_zone: null
+    checks: [finished_elevation, support, entry_path]
+    status: pending_site_check
+  - interface_id: IF-STAIR-003-UPPER
+    kind: STAIR_ENDPOINT
+    owner: DEMO-STAIR-003
+    participants: [DEMO-STAIR-003, DEMO-LANDING-003]
+    endpoint: upper
+    receiving_zone: null
+    checks: [finished_elevation, support, exit_path]
+    status: pending_site_check
+  - interface_id: IF-STAIR-003-FACADE_OPENING
+    kind: FACADE_OPENING
+    participants: [DEMO-STAIR-003]
+    actual_host: null
+    checks: [active_facade_bay, glass_and_mullions, actual_through_void]
+    status: pending_site_check
+  - interface_id: IF-STAIR-003-CLEARANCE
+    kind: CLEARANCE
+    participants: [DEMO-STAIR-003, DEMO-LANDING-003]
+    thresholds: null
+    checks: [headroom, side_clearance, handrail_continuity]
+    status: pending_site_check

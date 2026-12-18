@@ -1,0 +1,54 @@
+{
+  "issue_id": null,
+  "revision_id": null,
+  "file_sha256": null,
+  "pilot_id": null,
+  "plan_id": null,
+  "interface_id": null,
+  "category": null,
+  "severity": null,
+  "objects": [],
+  "location": {
+    "building_id": null,
+    "level_id": null,
+    "zone_id": null,
+    "world_xyz_mm": null,
+    "world_bounds_mm": null,
+    "scene_pid": null,
+    "camera": {
+      "eye_mm": null,
+      "target_mm": null,
+      "up": null,
+      "projection": null,
+      "fov_deg": null,
+      "ortho_height_mm": null
+    },
+    "section_plane_ref": null
+  },
+  "check_id": null,
+  "method": null,
+  "source_refs": [],
+  "expected": null,
+  "observed": null,
+  "unit": null,
+  "threshold_refs": [],
+  "exception_ref": null,
+  "evidence_paths": [],
+  "repair_proposal": null,
+  "assignee": null,
+  "status": "open",
+  "gates": {
+    "script_readback": {
+      "status": "pending",
+      "evidence": []
+    },
+    "desktop_review": {
+      "status": "pending",
+      "evidence": []
+    },
+    "design_confirmation": {
+      "status": "pending",
+      "evidence": []
+    }
+  }
+}

@@ -1,4 +1,10 @@
-# Unreleased — site analysis maps
+# 0.3.0-alpha.3 — 建筑、室内与构件协同
+
+- 新增逐室建模、地面边界、连廊、场景光影及多房间剖切轴测的复核方法。
+- 新增只读连廊双端测量检查及合成测试。原生几何检查仍需模型和本机工具。
+
+- 加入 SketchUp 构件与接口控制，按局部编辑、接口变更和正式交付选择检查深度，保存可续接的变更与核查记录。
+- 新增 SketchUp 建模、建筑设计和室内设计技能，支持发现本机执行方式、按楼层套准平面并核对门洞、玻璃视线与 SKP 交付。
 
 - Add a site-analysis-maps skill for native-pixel RGB vegetation grids, building-only VGA and model-ground winter/summer direct-sun duration.
 - Add reusable RGB-mask aggregation and transparent grid-plate helpers, configurable crop/opacity, white buildings and a coordinated blue/red palette.

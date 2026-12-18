@@ -1,0 +1,180 @@
+{
+  "warning": "Illustrative IDs and relations only; do not apply to sample model without native identification. Parent IDs illustrative.",
+  "records": [
+    {
+      "example_only": true,
+      "object_id": "7d0fb4a8-480b-5f21-b14b-8cf88816907d",
+      "code": "SITE-ROAD-017",
+      "logical_parent_id": "9d00be5f-0d76-5800-be66-221367b11f21",
+      "parent_alias": "SITE-GROUND-NORTH",
+      "role": "road",
+      "owner_system": "SITE",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-GROUND-017A"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "b3f31727-f6a3-527a-a343-28aa18fce6d8",
+      "code": "SITE-CURB-017",
+      "logical_parent_id": "9d00be5f-0d76-5800-be66-221367b11f21",
+      "parent_alias": "SITE-GROUND-NORTH",
+      "role": "curb",
+      "owner_system": "SITE",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-GROUND-017A",
+        "IF-GROUND-017B"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "86d645db-22a2-5fda-aefc-1e206cb3dec8",
+      "code": "SITE-SIDEWALK-017",
+      "logical_parent_id": "9d00be5f-0d76-5800-be66-221367b11f21",
+      "parent_alias": "SITE-GROUND-NORTH",
+      "role": "sidewalk",
+      "owner_system": "SITE",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-GROUND-017B",
+        "IF-GROUND-017C"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "597a18e8-a5ac-51b9-ae7e-db1967c3f423",
+      "code": "SITE-GREEN-017",
+      "logical_parent_id": "9d00be5f-0d76-5800-be66-221367b11f21",
+      "parent_alias": "SITE-GROUND-NORTH",
+      "role": "green",
+      "owner_system": "SITE",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-GROUND-017C"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "b7918c13-141c-5d54-96e3-ab32481208ec",
+      "code": "DEMO-STAIR-003",
+      "logical_parent_id": "9f950168-de46-5213-a45d-9648f973ecc2",
+      "parent_alias": "DEMO-B01-VERTICAL",
+      "role": "external_stair",
+      "owner_system": "BUILDING_VERTICAL",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-STAIR-003-LOWER",
+        "IF-STAIR-003-UPPER",
+        "IF-STAIR-003-SLAB_OPENING",
+        "IF-STAIR-003-FACADE_OPENING",
+        "IF-STAIR-003-CLEARANCE"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "fd6fdb2c-4a86-5e3d-8693-d607ab84e0b9",
+      "code": "DEMO-LANDING-003",
+      "logical_parent_id": "b7918c13-141c-5d54-96e3-ab32481208ec",
+      "parent_alias": "DEMO-STAIR-003",
+      "role": "landing",
+      "owner_system": "BUILDING_VERTICAL",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-STAIR-003-UPPER",
+        "IF-STAIR-003-CLEARANCE"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "08958f4c-a6dc-5029-941f-bce8dd5292a3",
+      "code": "DEMO-SLAB-003",
+      "logical_parent_id": "5fe480f3-8315-55e6-8552-4500426fd1be",
+      "parent_alias": "DEMO-B01-L02-ZONE_PENDING",
+      "role": "slab",
+      "owner_system": "BUILDING_LEVEL",
+      "geometry_kind": "group",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-STAIR-003-SLAB_OPENING"
+      ]
+    },
+    {
+      "example_only": true,
+      "object_id": "57dfaa97-3dd0-584f-965e-356f7da66db5",
+      "code": "DEMO-OPENING-003",
+      "logical_parent_id": "08958f4c-a6dc-5029-941f-bce8dd5292a3",
+      "parent_alias": "DEMO-SLAB-003",
+      "role": "slab_opening",
+      "owner_system": "BUILDING_LEVEL",
+      "geometry_kind": "void",
+      "frame": "project_world",
+      "unit": "mm",
+      "level_or_elevation": null,
+      "native_pid_path": null,
+      "source": "sample_native (illustrative; not inspected)",
+      "lifecycle": "candidate",
+      "design_state": "provisional",
+      "verification": "pending_site_check",
+      "interface_ids": [
+        "IF-STAIR-003-SLAB_OPENING"
+      ]
+    }
+  ]
+}

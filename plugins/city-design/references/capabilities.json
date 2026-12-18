@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-alpha.2",
+  "version": "0.3.0-alpha.3",
   "release_status": "ALPHA",
   "verification_date": "2026-09-15",
   "core": "PORTABLE_STANDARD_LIBRARY",
@@ -35,5 +35,13 @@
       "No measured vegetation/irradiance or survey accuracy",
       "Model geometry, missing context and tree seasonality remain explicit assumptions"
     ]
+  },
+  "modeling_review": {
+    "guide": "references/modeling-practice.md",
+    "status": "GUIDED_WORKFLOWS",
+    "bridge_check": "skills/sketchup-component-system/scripts/check_bridge.py",
+    "bridge_scope": "Synthetic tests of input measurements only",
+    "case": "PRACTICE-20261218-FLOOR-AXONS",
+    "review_date": "2026-12-18"
   }
 }

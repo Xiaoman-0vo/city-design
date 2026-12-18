@@ -1,7 +1,7 @@
 {
   "name": "city-design",
-  "version": "0.3.0-alpha.2",
-  "description": "照片辅助的城市分析底模工作流、独立示例、制图清单检查与 Rhino 8 兼容导出。实验版。",
+  "version": "0.3.0-alpha.3",
+  "description": "照片辅助的城市底模、建筑与室内设计、SketchUp 建模工作流、制图检查与 Rhino 8 兼容导出。实验版。",
   "author": {
     "name": "City Design"
   },
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "City Design",
     "shortDescription": "城市设计工作流与可复现示例（Alpha）",
-    "longDescription": "提供 Codex 设计技能、独立合成示例与检查工具。三软件连接需用户配置；真实场地精度和跨平台原生操作需分别验收。",
+    "longDescription": "提供 Codex 设计技能、独立合成示例与检查工具。SketchUp、Rhino、QGIS 和 AutoCAD 各自需核对本机连接与原生输出。",
     "developerName": "City Design",
     "category": "Productivity",
     "capabilities": [],

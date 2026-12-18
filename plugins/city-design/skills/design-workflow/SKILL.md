@@ -1,9 +1,11 @@
 ---
 name: design-workflow
-description: Coordinate City Design projects across QGIS, Rhino/Grasshopper and AutoCAD, using controlled copies, native file verification and evidence from design practice. Use for urban or architectural design work that needs these connected applications.
+description: Coordinate City Design projects across QGIS, Rhino/Grasshopper, AutoCAD and SketchUp, using controlled copies, native file verification and evidence from design practice. Use for urban or architectural work, local model revisions, render diagnostics and floor axonometrics.
 ---
 
 # City Design
+
+For local revisions, rendering diagnostics, cross-device delivery or floor cutaways, read the relevant section of [modeling practice](../../references/modeling-practice.md).
 
 Translate the user's design intention into editable native deliverables and checked changes. Read the selected project's AGENTS.md and state first; a plugin installation does not itself authorize unrelated projects or external publication.
 
@@ -29,6 +31,14 @@ Use `../../scripts/city_design.py assess-run --prefix <run-id>` to re-evaluate s
 On a write timeout, record `TIMEOUT_UNCERTAIN`, inspect the file/process state and reconcile before retrying. Do not replay a possibly completed mutation under a fresh name merely to avoid the check.
 
 Before handoff, compatibility export, uncertain recovery or updating a user-edited file, read `../../references/delivery-and-recovery.md`. Determine the recipient's Rhino version, preserve the editable original, and verify the exported copy. Check frozen objects and intentional deletions before rerunning an old generator. SDK acceptance and native application acceptance must be reported separately.
+
+## Route building and interior work
+
+- [SketchUp component control](../sketchup-component-system/SKILL.md) handles host relationships, adjacent geometry, collision checks and carrying open findings between revisions. Use it for multi-object or shared-definition SketchUp edits.
+
+- [SketchUp modeling](../sketchup-modeling/SKILL.md) handles native SKP edits, component and group structure, application or SDK execution, and saved handoff. Discover the local SketchUp route before use.
+- [Architectural design](../architectural-design/SKILL.md) handles massing, building circulation, floor-plan registration, split levels and sections.
+- [Interior design](../interior-design/SKILL.md) handles plan-derived partitions and real door openings and frames, plus fixtures and material choices where the brief calls for interior design.
 
 ## Establish ground layout before placing site objects
 

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "interface_id": null,
+  "kind": null,
+  "owner_id": null,
+  "host_ids": [],
+  "participants": [],
+  "basis_refs": [],
+  "geometry_relation": {
+    "kind": null,
+    "frame": "project_world",
+    "unit": "mm",
+    "control_geometry_ref": null,
+    "parameters": {}
+  },
+  "depends_on": [],
+  "dependent_ids": [],
+  "authorized_write_ids": [],
+  "protected_ids": [],
+  "checks": [],
+  "thresholds": [],
+  "allowed_exceptions": [],
+  "verification": "pending_site_check",
+  "approval_ref": null
+}

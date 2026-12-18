@@ -2,12 +2,15 @@
 
 面向 **Codex** 的城市设计工作流插件：用现场照片、总平面和已有模型组织可编辑的城市分析底模，并保留对象编号、资料依据和检查记录。
 
-当前版本 **0.3.0-alpha.2**。核心检查与合成示例可以独立运行；连接 Rhino、QGIS、AutoCAD 需要另行配置对应软件和工具。实际场地定位与尺寸仍需单独校核。
+当前版本 **0.3.0-alpha.3**。核心检查与合成示例可以独立运行；连接 Rhino、QGIS、AutoCAD 需要另行配置对应软件和工具。实际场地定位与尺寸仍需单独校核。
 
 ## 能做什么
 
 - 按“地面格局 → 建筑定位 → 入口、围栏与绿化 → 细化”组织建模。
 - 保留每张照片的独立角度和原始相机信息，区分照片证据与暂定几何。
+- [建模与出图经验](plugins/city-design/references/modeling-practice.md)涵盖逐室深化、幕墙收口、楼梯穿插、连廊接缝、光影排查和整层轴测。可用[桥头检查工具](plugins/city-design/skills/sketchup-component-system/references/bridge.md)复核两端测量值。
+- [SketchUp 构件与接口控制](plugins/city-design/skills/sketchup-component-system/SKILL.md)按改动风险核对碰撞、净空、对位和变更记录。
+- [SketchUp 建模](plugins/city-design/skills/sketchup-modeling/SKILL.md)、[建筑设计](plugins/city-design/skills/architectural-design/SKILL.md)、[室内设计](plugins/city-design/skills/interior-design/SKILL.md)提供原生模型交接、逐层图模套准、墙与门洞及透玻璃复核工作流。SketchUp 执行依赖本机可用的软件接口。
 - 创建不依赖私人资料的四栋建筑示例，输出平面预览、参数和核对记录。
 - 检查 7 条已映射的制图清单规则，缺少依据时明确报告。
 - 可选：生成 Rhino 8 示例文件，或将受支持的 3DM 几何导出为 Rhino 8 副本并重新读取核对。

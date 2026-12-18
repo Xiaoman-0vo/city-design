@@ -1,0 +1,21 @@
+{
+  "frame": "project_world",
+  "unit": "mm",
+  "criteria": {
+    "source": "Synthetic fixture only. Replace all limits and measurements for real projects.",
+    "max_xy_mm": 3,
+    "max_z_mm": 2,
+    "max_angle_deg": 0.2,
+    "min_clear_mm": 1600
+  },
+  "ends": {
+    "A": {
+      "landing": {"center_mm": [100, 200, 4500], "outward_xy": [1, 0], "clear_width_mm": 1900},
+      "bridge": {"center_mm": [100, 200, 4500], "outward_xy": [-1, 0], "clear_width_mm": 1800}
+    },
+    "B": {
+      "landing": {"center_mm": [12100, 6200, 4500], "outward_xy": [0, -1], "clear_width_mm": 1800},
+      "bridge": {"center_mm": [12100, 6200, 4500], "outward_xy": [0, 1], "clear_width_mm": 1800}
+    }
+  }
+}

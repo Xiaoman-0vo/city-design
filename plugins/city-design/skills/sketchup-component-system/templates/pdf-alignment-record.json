@@ -1,0 +1,18 @@
+{
+  "alignment_id": null,
+  "source_path": null,
+  "source_sha256": null,
+  "page_index": null,
+  "pdf_coordinate_unit": null,
+  "pdf_crop_box": null,
+  "pdf_rotation_deg": null,
+  "target_frame": "project_world",
+  "target_length_unit": "mm",
+  "matrix_convention": "row-major 3x3 XY homogeneous, column vectors",
+  "pdf_to_world_xy": null,
+  "anchors": [],
+  "residuals_mm": [],
+  "acceptance_tolerance_ref": null,
+  "target_zone_ids": [],
+  "verification": "pending_site_check"
+}

@@ -1,0 +1,18 @@
+{
+  "threshold_id": null,
+  "category": null,
+  "category_options": [
+    "numeric_modeling",
+    "design_dimension",
+    "regulatory_requirement",
+    "candidate_screening_only"
+  ],
+  "quantity": null,
+  "value": null,
+  "unit": null,
+  "comparison": null,
+  "source_ref": null,
+  "source_version_or_clause": null,
+  "calibration_evidence": null,
+  "verification": "pending_site_check"
+}

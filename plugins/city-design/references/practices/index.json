@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-09-15",
+  "updated_on": "2026-12-18",
   "method": "Promote only capabilities supported by retained inputs, native outputs and checks.",
   "cases": [
     {
@@ -97,6 +97,22 @@
         "树冠季相或法规合规结论"
       ],
       "evidence": "references/practices/analysis-maps-20260915.json"
+    },
+    {
+      "id": "PRACTICE-20261218-FLOOR-AXONS",
+      "title": "多房间剖切轴测与局部重排",
+      "scope": "两张整层图与八张局部图，保留主图的版式调整",
+      "result": "CASE_VERIFIED_IMAGE_AND_CAMERA_CHECKS",
+      "promoted": [
+        "同版本提取楼层和局部，核对支撑面与遮挡",
+        "复核正交相机俯角与图面轴向",
+        "同一位置的主图逐像素比对和透明通道核对"
+      ],
+      "not_promoted": [
+        "任意模型自动分房与碰撞检测",
+        "原生几何、尺寸和通行验收"
+      ],
+      "evidence": "references/modeling-practice.md"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "level_id": null,
+  "zone_id": null,
+  "building_id": null,
+  "slab_object_id": null,
+  "level_label": null,
+  "frame": "project_world",
+  "unit": "mm",
+  "support_polygon_ref": null,
+  "surface_ref": null,
+  "z_structural_mm": null,
+  "z_finish_mm": null,
+  "slab_bottom_mm": null,
+  "z_range_mm": null,
+  "source_refs": [],
+  "verification": "pending_site_check"
+}
