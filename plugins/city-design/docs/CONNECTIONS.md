@@ -7,7 +7,7 @@
 | Rhino 8 / 9，Windows / macOS | McNeel 官方 Rhino-MCP-Platform；上游源码 MIT | Rhino 包管理器安装，取得 router 路径，生成并注册 Codex 配置 |
 | QGIS，Windows / macOS / Linux | 社区 `nkarasiak/qgis-mcp`，收录在 QGIS 插件库；GPL-2.0 | 下载校验同一提交的插件与服务，安装锁定依赖，配置本机令牌，再做 MCP 检查 |
 | AutoCAD / Civil 3D，Windows | Autodesk 官方 MCP，Tech Preview | 官方文档支持 Autodesk Assistant；AutoCAD 为读取/分析，Civil 3D 另有写工具 |
-| AutoCAD 2024，macOS | 上述官方 MCP 路线不支持 | 保留已有 AutoLISP / Core Console / GUI 工作流；本版本没有将私人适配器转换为通用 Mac MCP |
+| AutoCAD 2024，macOS | 上述官方 MCP 路线不支持 | [插件内置 Core Console 绘图命令](AUTOCAD.md)，可独立保存、回读 DWG |
 | Autodesk Help，跨平台客户端 | Autodesk 官方远程 MCP | 可选注册到 Codex，用来查文档，不能操作本地 DWG |
 
 官方来源：[Rhino 安装到 Codex](https://github.com/mcneel/RhinoAI/blob/rhino-9.x/docs/content/docs/getting-started/codex.md)、[QGIS 插件库](https://plugins.qgis.org/plugins/qgis_mcp_plugin/)、[QGIS MCP 源码](https://github.com/nkarasiak/qgis-mcp)、[AutoCAD/Civil 3D MCP](https://help.autodesk.com/view/ADSKMCP/ENU/?guid=ADSKMCP_AutoCADCivil3DMcp_autodesk_autocad_civil_3d_mcp_html)、[Autodesk Help MCP](https://help.autodesk.com/view/ADSKMCP/ENU/?guid=ADSKMCP_KnowledgeMcp_autodesk_product_help_mcp_server_html)。机器可读来源及版本见 `references/connections.json`。
@@ -85,7 +85,7 @@ CLI 不在 PATH 时指定 `--codex "<actual-codex-executable>"`。工具使用 C
 
 在具备该功能的 Windows AutoCAD/Civil 3D 中打开 Autodesk Assistant 并启用 Tech Preview，运行 `MCPHTTPSTART`，使用其返回的真实地址；`MCPCONFIG` 查看启用工具，`MCPHTTPSTOP` 停止。用 Assistant 读取当前图纸的图层和对象数量，与打开的 DWG 核对。官方示例中的 5001 是示例端口，不要硬编码。
 
-当前产品文档只列 Autodesk Assistant 为支持客户端，未建立该产品路线到 Codex 的受支持配置。因此本工具**不生成一个虚假的 AutoCAD Codex 条目**，也不把 Civil 3D 的写入功能算作 AutoCAD 能力。Mac AutoCAD 2024 不具备此官方路线；继续使用经过项目验收的脚本/GUI，并单独核验保存的 DWG。源码包提供的城市建模技能仍可指导这条工作流，但不等于已附带通用执行器。
+当前产品文档只列 Autodesk Assistant 为支持客户端，未建立该产品路线到 Codex 的受支持配置。因此本工具**不生成一个虚假的 AutoCAD Codex 条目**，也不把 Civil 3D 的写入功能算作 AutoCAD 能力。Mac AutoCAD 2024 不具备此官方路线；本地绘图可另用 [Core Console 执行器](AUTOCAD.md)。图纸窗口与打印效果需单独核对。
 
 如需在 Codex 中查询 Autodesk 官方文档，可单独启用：
 

@@ -1,12 +1,13 @@
-# City Design 0.3.0-alpha.3
+# City Design 0.3.0-alpha.4
 
-照片辅助的城市分析底模工作流、可独立运行的合成示例、制图清单检查与 Rhino 8 交换副本导出。
+AutoCAD 原生 DWG 副本编辑、照片辅助的城市分析底模工作流、可独立运行的合成示例、制图清单检查与 Rhino 8 交换副本导出。
 
 从 `scripts/city_design.py doctor` 开始。没有私人项目也可以运行 `demo --output <new-directory>`。
 
 - [使用与配置](docs/USAGE.md)
 - [验证与边界](docs/VALIDATION.md)
 - [设计工作流](skills/design-workflow/SKILL.md)
+- [AutoCAD 本地绘图与 DWG 编辑](docs/AUTOCAD.md)支持读取图层和实体、按句柄批量修改、另存并独立回读。已在 Mac AutoCAD 2024 上实测合成样图。
 - [建模与出图经验](references/modeling-practice.md)涵盖逐室深化、幕墙收口、楼梯穿插、连廊接缝、光影排查和整层轴测。可用[桥头检查工具](skills/sketchup-component-system/references/bridge.md)复核两端测量值。
 - [SketchUp 构件与接口控制](skills/sketchup-component-system/SKILL.md)按改动风险核对碰撞、净空、对位和变更记录。
 - [SketchUp 建模](skills/sketchup-modeling/SKILL.md)、[建筑设计](skills/architectural-design/SKILL.md)、[室内设计](skills/interior-design/SKILL.md)提供原生模型交接、逐层图模套准、墙与门洞及透玻璃复核工作流。SketchUp 执行依赖本机可用的软件接口。

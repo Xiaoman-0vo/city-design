@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-alpha.3",
+  "version": "0.3.0-alpha.4",
   "release_status": "ALPHA",
   "verification_date": "2026-09-15",
   "core": "PORTABLE_STANDARD_LIBRARY",
@@ -43,5 +43,17 @@
     "bridge_scope": "Synthetic tests of input measurements only",
     "case": "PRACTICE-20261218-FLOOR-AXONS",
     "review_date": "2026-12-18"
+  },
+  "cad_native": {
+    "guide": "docs/AUTOCAD.md",
+    "entrypoint": "scripts/city_design.py cad",
+    "backend": "scripts/cad_native.py",
+    "scope": "Local Core Console, independent DWG copies, model space only",
+    "status": "MAC_AUTOCAD_2024_SYNTHETIC_READBACK_VERIFIED",
+    "unverified": [
+      "Windows runtime",
+      "Desktop appearance and plot output",
+      "Nested block and external reference integrity"
+    ]
   }
 }

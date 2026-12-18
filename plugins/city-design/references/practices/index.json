@@ -113,6 +113,23 @@
         "原生几何、尺寸和通行验收"
       ],
       "evidence": "references/modeling-practice.md"
+    },
+    {
+      "id": "PRACTICE-20261218-CAD",
+      "title": "AutoCAD 本机图纸创建、受控编辑与独立回读",
+      "scope": "Mac AutoCAD 2024 合成样图，毫米房间与米制四栋楼",
+      "result": "NATIVE_DWG_SYNTHETIC_READBACK_VERIFIED",
+      "promoted": [
+        "使用独立临时快照回读",
+        "中文脚本使用 UTF-8 BOM，按图纸代码页解码并比对原文",
+        "源文件指纹与实体句柄绑定"
+      ],
+      "not_promoted": [
+        "Windows 原生执行",
+        "复杂图纸无损转换",
+        "字体与打印验收"
+      ],
+      "evidence": "docs/VALIDATION.md"
     }
   ]
 }

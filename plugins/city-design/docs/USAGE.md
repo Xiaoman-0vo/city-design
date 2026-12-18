@@ -19,6 +19,10 @@ python3 <plugin>/scripts/city_design.py --project ./my-project check-drawing --m
 
 新增工具：`scripts/connections.py`。按[三软件连接与安装](CONNECTIONS.md)核实官方/社区来源、平台支持，安装 QGIS 两端、生成并注册本机配置，再运行 MCP 检查。已有可用配置会保留。
 
+## 本地 CAD
+
+运行 `python3 scripts/city_design.py cad doctor` 定位本机 Core Console。可直接使用[绘图计划和 DWG 副本编辑说明](AUTOCAD.md)，无须绑定旧项目。
+
 ## 私人配置
 
 正常检查可直接使用 `--project`。可选的连接配置从高到低选择：`--config` → `CITY_DESIGN_CONFIG` → 插件内的 `config/local-binding.json`。项目路径从 `--project` → `CITY_DESIGN_PROJECT` → 配置中的 `project_root` 选择。

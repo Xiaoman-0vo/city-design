@@ -1,0 +1,9 @@
+{
+  "unit": "mm",
+  "entities": [
+    {"type": "LWPOLYLINE", "layer": "A-WALL", "points": [[0,0],[6200,0],[6200,4600],[0,4600]], "closed": true},
+    {"type": "LINE", "layer": "A-GLASS", "points": [[500,4450],[5000,4450]]},
+    {"type": "CIRCLE", "layer": "A-FURN", "center": [2500,2300], "radius": 600},
+    {"type": "TEXT", "layer": "建筑标注", "at": [300,350], "text": "共享工作室 01", "height": 180}
+  ]
+}

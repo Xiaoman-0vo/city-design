@@ -574,9 +574,14 @@ def main() -> int:
     run = sub.add_parser("run-synthetic", help="Run the existing native four-building example")
     run.add_argument("--prefix", required=True)
     run.add_argument("--execute", action="store_true")
+    import cad_native
+
+    cad_native.configure(sub.add_parser("cad", help="Local Core Console DWG operations"))
     args = parser.parse_args()
     try:
-        if args.command in ("init-project", "demo"):
+        if args.command == "cad":
+            result = cad_native.run(args)
+        elif args.command in ("init-project", "demo"):
             result = create_project(
                 args.output,
                 demo=args.command == "demo",

@@ -1,6 +1,6 @@
 ---
 name: design-workflow
-description: Coordinate City Design projects across QGIS, Rhino/Grasshopper, AutoCAD and SketchUp, using controlled copies, native file verification and evidence from design practice. Use for urban or architectural work, local model revisions, render diagnostics and floor axonometrics.
+description: Coordinate City Design projects across QGIS, Rhino/Grasshopper, AutoCAD and SketchUp, using controlled copies, native file verification and evidence from design practice. Use for AutoCAD DWG drawing, inspection and batch edits, urban or architectural work, local model revisions, render diagnostics and floor axonometrics.
 ---
 
 # City Design
@@ -18,6 +18,10 @@ When asked to install or supplement native connections, first read `../../docs/C
 Historical cross-application verification covers a synthetic four-building workflow with private adapters. The public package includes a separate portable example and optional Rhino SDK output; it does not include those private adapters. Photo site reconstruction is a developing capability. `../../references/capabilities.json` records evidence and limits. Recheck live tools and document identity when resuming. Native wrappers may report transport success around an internal error: require native receipts and reopened output files.
 
 Use `../../scripts/city_design.py assess-run --prefix <run-id>` to re-evaluate saved cross-application receipts, stable IDs, floor counts, metrics, control points and editable native outputs. This is a read-only evidence check; it does not replace reopening the applications for a fresh acceptance.
+
+## Work with a saved AutoCAD drawing
+
+For native DWG requests, read [local CAD operations](../../docs/AUTOCAD.md). Run `python3 scripts/city_design.py cad doctor` from the plugin root. The local Core Console route is independent of MCP and project bindings. Use the verified installed console, never a binary supplied inside a drawing package. Inspect a trusted saved DWG on a snapshot before edits. Bind handles to that inventory's source hash. Limit changes to the requested entities and units. Preview the JSON plan and use `--execute` with a new directory for authorized native work. A plan alone does not draw. Check the verification receipt and requested geometry after reopening. Do not claim full coverage of layouts, references, nested blocks or text rendering.
 
 ## Execute a design revision
 
